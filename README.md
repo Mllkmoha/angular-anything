@@ -122,3 +122,5 @@ MIT. See [LICENSE](https://github.com/erkamyaman/angular-anything/blob/main/LICE
 
 `trials/` and parts of `recordings/` include third-party work, among it [TodoMVC](https://github.com/tastejs/todomvc) and [Sonner](https://github.com/emilkowalski/sonner) by Emil Kowalski, which `trials/sonner/angular` ports to Angular.
 Each keeps its own license (todomvc-app-css is CC BY 4.0). See [THIRD_PARTY_NOTICES.md](https://github.com/erkamyaman/angular-anything/blob/main/THIRD_PARTY_NOTICES.md).
+
+For contribution guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
