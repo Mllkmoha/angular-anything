@@ -21,7 +21,7 @@ pnpm typecheck
 pnpm test
 ```
 
-The full test suite drives Chromium and takes several minutes. The project reports 649 tests taking about 6.5 minutes on a Mac; allow enough time for the run to finish.
+The full test suite drives Chromium and takes several minutes.
 
 To run one test file:
 
